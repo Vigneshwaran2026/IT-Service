@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Stackly Web App</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet"
+ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+body{
+  background:#0b0b0b;
+  color:#fff;
+}
+
+/* APP CONTAINER */
+.app{
+  max-width:1100px;
+  margin:30px auto;
+  background:#000;
+  border-radius:24px;
+  border:2px solid #b6ff2a;
+  box-shadow:0 0 0 4px rgba(182,255,42,.15),
+             0 40px 80px rgba(0,0,0,.8);
+  overflow:hidden;
+}
+
+/* HEADER */
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 24px;
+  border-bottom:1px solid #1f1f1f;
+}
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.logo-icon{
+  width:36px;height:36px;
+  border-radius:50%;
+  background:#b6ff2a;
+  color:#000;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:800;
+}
+.profile img{
+  width:38px;height:38px;
+  border-radius:50%;
+  border:2px solid #b6ff2a;
+}
+
+/* NAV */
+.nav{
+  display:flex;
+  gap:30px;
+}
+.nav div{
+  cursor:pointer;
+  font-weight:500;
+}
+.nav .active{
+  color:#b6ff2a;
+}
+
+/* SCREENS */
+.screen{display:none}
+.screen.active{display:block}
+
+/* BALANCE */
+.balance-card{
+  margin:24px;
+  padding:24px;
+  border-radius:24px;
+  background:linear-gradient(135deg,#1c6e3b,#b6ff2a);
+  color:#000;
+}
+.balance-card h2{margin:10px 0}
+.actions{
+  display:flex;
+  gap:14px;
+  margin-top:14px;
+}
+.btn{
+  padding:12px 26px;
+  border:none;
+  border-radius:30px;
+  background:#b6ff2a;
+  color:#000;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:24px;
+  padding:0 24px 24px;
+}
+
+/* SECTION */
+.section{
+  background:#0c0c0c;
+  padding:20px;
+  border-radius:20px;
+}
+.section h4{
+  margin-bottom:14px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.item{
+  display:flex;
+  justify-content:space-between;
+  padding:10px 0;
+  border-bottom:1px solid #1f1f1f;
+  font-size:14px;
+}
+.item:last-child{border-bottom:none}
+
+/* QUICK */
+.quick{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
+}
+.quick-box{
+  background:#111;
+  border:1px solid #222;
+  border-radius:16px;
+  padding:20px;
+  text-align:center;
+  cursor:pointer;
+}
+.quick-box i{
+  font-size:22px;
+  color:#b6ff2a;
+  margin-bottom:6px;
+}
+
+/* PAY GRID */
+.pay-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:16px;
+}
+.pay-box{
+  background:#111;
+  border:1px solid #222;
+  border-radius:16px;
+  padding:24px;
+  text-align:center;
+  cursor:pointer;
+}
+.pay-box i{
+  font-size:26px;
+  color:#b6ff2a;
+  margin-bottom:8px;
+}
+
+/* RECEIVE */
+.qr-box{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:14px;
+}
+.qr-box img{
+  width:180px;
+  background:#fff;
+  padding:10px;
+  border-radius:16px;
+}
+.qr-actions{
+  display:flex;
+  gap:14px;
+}
+.qr-actions .btn{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+
+/* ===============================
+   MOBILE RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+
+  body{
+    padding:10px;
+    height:auto;
+  }
+
+  /* APP CONTAINER */
+  .app{
+    width:100%;
+    max-width:100%;
+    margin:0;
+    border-radius:18px;
+  }
+
+  /* HEADER */
+  .header{
+    padding:14px 16px;
+  }
+
+  .logo strong{
+    font-size:14px;
+  }
+
+  .profile img{
+    width:32px;
+    height:32px;
+  }
+
+  /* BALANCE CARD */
+  .balance-card{
+    margin:14px;
+    padding:18px;
+    border-radius:18px;
+  }
+
+  .balance-card h2{
+    font-size:22px;
+  }
+
+  .actions{
+    flex-direction:column;
+  }
+
+  .btn{
+    width:100%;
+  }
+
+  /* GRID → STACK */
+  .grid{
+    grid-template-columns:1fr;
+    gap:16px;
+    padding:0 14px 14px;
+  }
+
+  /* SECTION */
+  .section{
+    padding:16px;
+    border-radius:16px;
+  }
+
+  .section h4{
+    font-size:15px;
+  }
+
+  .item{
+    font-size:13px;
+  }
+
+  /* QUICK ACTIONS */
+  .quick{
+    grid-template-columns:repeat(3,1fr);
+    gap:12px;
+  }
+
+  .quick-box{
+    padding:14px;
+    border-radius:14px;
+  }
+
+  .quick-box i{
+    font-size:20px;
+  }
+
+  /* PAY GRID */
+  .pay-grid{
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+  }
+
+  .pay-box{
+    padding:18px;
+    font-size:13px;
+  }
+
+  .pay-box i{
+    font-size:22px;
+  }
+
+  /* RECEIVE QR */
+  .qr-box img{
+    width:160px;
+  }
+
+  .qr-actions{
+    flex-direction:column;
+    width:100%;
+  }
+
+  .qr-actions .btn{
+    width:100%;
+    justify-content:center;
+  }
+
+  /* NAV BAR */
+  .nav{
+    gap:20px;
+    padding:10px 0;
+  }
+
+  .nav div{
+    font-size:11px;
+  }
+
+  .nav i{
+    font-size:16px;
+  }
+
+}
+
+
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+<!-- HEADER -->
+<div class="header">
+  <div class="logo">
+    <div class="logo-icon">S</div>
+    <strong>Stackly</strong>
+  </div>
+
+  <div class="nav">
+    <div class="active" onclick="show('home')">Home</div>
+    <div onclick="show('pay')">Pay</div>
+    <div onclick="show('history')">History</div>
+  </div>
+
+  <div class="profile">
+    <img src="https://i.pravatar.cc/100?img=12">
+  </div>
+</div>
+
+<!-- HOME -->
+<div id="home" class="screen active">
+
+  <div class="balance-card">
+    <small>Available Balance</small>
+    <h2>₹20,318.00</h2>
+    <div class="actions">
+      <button class="btn" onclick="show('pay')">Pay</button>
+      <button class="btn" onclick="show('receive')">Receive</button>
+    </div>
+  </div>
+
+  <div class="grid">
+
+    <div class="section">
+      <h4><i class="fa-solid fa-clock"></i> Recent Transactions</h4>
+      <div class="item"><span>Mobile Recharge</span><span>-299</span></div>
+      <div class="item"><span>Electricity Bill</span><span>-1250</span></div>
+      <div class="item"><span>Netflix</span><span>-10.99</span></div>
+    </div>
+
+    <div class="section">
+      <h4><i class="fa-solid fa-bolt"></i> Quick Actions</h4>
+      <div class="quick">
+        <div class="quick-box" onclick="show('pay')">
+          <i class="fa-solid fa-wallet"></i>Pay
+        </div>
+        <div class="quick-box" onclick="show('history')">
+          <i class="fa-solid fa-clock"></i>History
+        </div>
+        <div class="quick-box" onclick="show('receive')">
+          <i class="fa-solid fa-qrcode"></i>Receive
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="grid">
+    <div class="section">
+      <h4><i class="fa-solid fa-gift"></i> Offers</h4>
+      <div class="item"><span>10% Cashback on Recharge</span><span>NEW</span></div>
+      <div class="item"><span>₹100 Shopping Voucher</span><span>🎉</span></div>
+    </div>
+
+    <div class="section">
+      <h4><i class="fa-solid fa-hand-holding-dollar"></i> Loans & Credit</h4>
+      <div class="item"><span>Personal Loan</span><span>Apply</span></div>
+      <div class="item"><span>Credit Limit</span><span>₹50,000</span></div>
+    </div>
+  </div>
+
+</div>
+
+<!-- PAY -->
+<div id="pay" class="screen hidden">
+  <div class="back" onclick="show('home')">← Back</div>
+
+  <div class="section">
+    <h4>Pay Services</h4>
+
+    <div class="pay-grid">
+      <div class="pay-box" onclick="show('payMobile')">
+        <i class="fa-solid fa-mobile-screen-button"></i>
+        Pay Mobile
+      </div>
+
+      <div class="pay-box" onclick="show('payUpi')">
+        <i class="fa-solid fa-qrcode"></i>
+        Pay UPI
+      </div>
+
+      <div class="pay-box" onclick="show('payElectricity')">
+        <i class="fa-solid fa-bolt"></i>
+        Electricity
+      </div>
+
+      <div class="pay-box" onclick="show('payDth')">
+        <i class="fa-solid fa-tv"></i>
+        DTH
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div id="payMobile" class="screen hidden">
+  <div class="back" onclick="show('pay')">← Back</div>
+
+  <div class="section">
+    <h4>Pay Mobile Number</h4>
+
+    <input type="text" placeholder="Mobile Number"
+      style="width:100%;padding:12px;border-radius:12px;margin:10px 0">
+
+    <input type="number" placeholder="Amount"
+      style="width:100%;padding:12px;border-radius:12px;margin-bottom:12px">
+
+    <button class="btn" onclick="alert('Mobile Payment Successful')">
+      Pay Now
+    </button>
+  </div>
+</div>
+
+<div id="payUpi" class="screen hidden">
+  <div class="back" onclick="show('pay')">← Back</div>
+
+  <div class="section">
+    <h4>Pay via UPI</h4>
+
+    <input type="text" placeholder="Enter UPI ID (name@upi)"
+      style="width:100%;padding:12px;border-radius:12px;margin:10px 0">
+
+    <input type="number" placeholder="Amount"
+      style="width:100%;padding:12px;border-radius:12px;margin-bottom:12px">
+
+    <button class="btn" onclick="alert('UPI Payment Successful')">
+      Pay Now
+    </button>
+  </div>
+</div>
+
+<div id="payElectricity" class="screen hidden">
+  <div class="back" onclick="show('pay')">← Back</div>
+
+  <div class="section">
+    <h4>Electricity Bill</h4>
+
+    <input type="text" placeholder="Consumer Number"
+      style="width:100%;padding:12px;border-radius:12px;margin:10px 0">
+
+    <input type="number" placeholder="Bill Amount"
+      style="width:100%;padding:12px;border-radius:12px;margin-bottom:12px">
+
+    <button class="btn" onclick="alert('Electricity Bill Paid')">
+      Pay Bill
+    </button>
+  </div>
+</div>
+
+<div id="payDth" class="screen hidden">
+  <div class="back" onclick="show('pay')">← Back</div>
+
+  <div class="section">
+    <h4>DTH Recharge</h4>
+
+    <input type="text" placeholder="Subscriber ID"
+      style="width:100%;padding:12px;border-radius:12px;margin:10px 0">
+
+    <input type="number" placeholder="Recharge Amount"
+      style="width:100%;padding:12px;border-radius:12px;margin-bottom:12px">
+
+    <button class="btn" onclick="alert('DTH Recharge Successful')">
+      Recharge
+    </button>
+  </div>
+</div>
+
+
+
+<!-- RECEIVE -->
+<div id="receive" class="screen">
+  <div class="section" style="margin:24px;text-align:center">
+    <h4><i class="fa-solid fa-qrcode"></i> Receive Money</h4>
+
+    <div class="qr-box">
+      <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=sujon@stackly">
+      <h2>sujon@stackly</h2>
+
+      <div class="qr-actions">
+        <button class="btn">
+          <i class="fa-solid fa-copy"></i> Copy
+        </button>
+        <button class="btn">
+          <i class="fa-solid fa-share-nodes"></i> Share
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HISTORY -->
+<div id="history" class="screen">
+  <div class="section" style="margin:24px">
+    <h4><i class="fa-solid fa-clock"></i> Transaction History</h4>
+    <div class="item"><span>Mobile Recharge</span><span>-299</span></div>
+    <div class="item"><span>Electricity Bill</span><span>-1250</span></div>
+    <div class="item"><span>Netflix</span><span>-10.99</span></div>
+  </div>
+</div>
+
+</div>
+
+<script>
+function show(id){
+  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+
+  document.querySelectorAll('.nav div').forEach(n=>n.classList.remove('active'));
+  if(document.querySelector(`.nav div[onclick="show('${id}')"]`)){
+    document.querySelector(`.nav div[onclick="show('${id}')"]`).classList.add('active');
+  }
+}
+</script>
+
+</body>
+</html>

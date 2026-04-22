@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+    <!-- IMPORTANT: Mobile responsiveness -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Browser compatibility -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <title>Payment</title>
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= PAGE LOADER ================= -->
+<div id="page-loader">
+  <div class="loader-wrapper">
+
+    <!-- Payment Icon Stack -->
+<div class="payment-stack">
+  <i class="fa-brands fa-cc-visa active"></i>
+  <i class="fa-brands fa-cc-mastercard"></i>
+  <i class="fa-brands fa-cc-paypal"></i>
+</div>
+
+    <!-- Loader Animation -->
+    <div class="loader"></div>
+
+    <p>Securing your payment experience…</p>
+  </div>
+</div>
+
+<!-- TOP HEADER -->
+<div class="top-header">
+  <div>
+    <i class="fa-solid fa-phone"></i> 24/7 hours support |
+    <i class="fa-solid fa-envelope"></i> info@stackly.com
+  </div>
+  <div class="social">
+        <a href="404.html"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="404.html"><i class="fa-brands fa-youtube"></i></a>
+        <a href="404.html"><i class="fa-brands fa-twitter"></i></a>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+ <div class="logo">
+  <a href="index.html">
+    <img src="Images/logo.webp" alt="Stackly Logo">
+  </a>
+</div>
+
+  <!-- ✅ HAMBURGER MUST BE HERE -->
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- NAV LINKS -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="404.html">About Us</a>
+    <a href="404.html">Pages</a>
+    <a href="404.html">Blog</a>
+    <a href="404.html">Contact Us</a>
+  </nav>
+
+  <div class="nav-actions">
+    <a href="404.html" class="login-btn">LOGIN</a>
+    <a href="404.html" class="contact-btn">Contact Us</a>
+  </div>
+
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+  <!-- BACKGROUND SHAPES -->
+  <div class="bg-animation">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- LEFT -->
+  <div class="hero-left">
+    <p class="tag">✨ EASY PAYMENT</p>
+
+    <h1 class="wave-text">
+  <span>F</span><span>a</span><span>s</span><span>t</span>,
+  <span>S</span><span>e</span><span>c</span><span>u</span><span>r</span><span>e</span>,
+  <span>&</span><br>
+  <span>E</span><span>a</span><span>s</span><span>y</span>
+  <span>T</span><span>r</span><span>a</span><span>n</span><span>s</span><span>a</span><span>c</span><span>t</span><span>i</span><span>o</span><span>n</span><span>s</span>.
+</h1>
+
+
+    <p class="desc">
+      Effortlessly send, receive, and request money online with PayOne.
+    </p>
+
+    <div class="hero-buttons">
+<a href="404.html" class="primary-btn">
+  <i class="fa-solid fa-calendar-check"></i>
+  MAKE AN APPOINTMENT
+</a>
+
+<a href="404.html" class="video-btn">
+  <i class="fa-solid fa-play"></i>
+  WATCH VIDEO
+</a>
+
+    </div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="hero-right">
+
+    <div class="users-box">
+      <strong>25k+</strong>
+      <span>Active Users</span>
+    </div>
+
+    <!-- REAL IMAGE -->
+    <img src="Images/phone.webp" class="hero-img" alt="Payment App">
+
+    <div class="payment-box">
+      <h4>Payment Received</h4>
+      <p class="amount">+₹55,890.00</p>
+      <span>1st Jan, 2026 · 3.09%</span>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="features">
+
+  <!-- LEFT CONTENT -->
+  <div class="features-left">
+
+    <span class="section-tag">✨ Our Features</span>
+    <h2>Stackly Features</h2>
+
+    <div class="feature-item fade-in">
+  <div class="icon-box">
+    <i class="fa-solid fa-handshake"></i>
+  </div>
+  <div>
+    <h4>Fair & Honest Transactions</h4>
+    <p>
+      Send and receive payments worldwide with ease, speed,
+      and top-tier security.
+    </p>
+  </div>
+</div>
+
+<div class="feature-item fade-in">
+  <div class="icon-box">
+    <i class="fa-solid fa-shield-halved"></i>
+  </div>
+  <div>
+    <h4>Robust Data Protection</h4>
+    <p>
+      Send and receive payments worldwide with ease, speed,
+      and top-tier security.
+    </p>
+  </div>
+</div>
+
+<div class="feature-item fade-in">
+  <div class="icon-box">
+    <i class="fa-solid fa-globe"></i>
+  </div>
+  <div>
+    <h4>Global Money Transfers</h4>
+    <p>
+      Send and receive payments worldwide with ease, speed,
+      and top-tier security.
+    </p>
+  </div>
+</div>
+
+  </div>
+
+  <!-- RIGHT CONTENT -->
+  <div class="features-right fade-in">
+
+    <p class="features-top-text">
+      Reliable, secure, fast, global, convenient, trusted,
+      seamless, innovative.
+    </p>
+
+    <div class="image-card fade-in">
+
+      <!-- SUCCESS BADGE -->
+      <div class="success-badge">
+        <strong>45%</strong>
+        <span>Success rate</span>
+      </div>
+
+      <!-- IMAGE -->
+      <img src="Images/hold.webp" alt="User holding card">
+
+      <!-- BANKING BADGE -->
+      <div class="bank-badge">
+        <strong>9.8k</strong>
+        <span>Banking Card<br>available</span>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="why-payone">
+
+  <h2>WHY STACKLY</h2>
+  <p class="why-subtitle">
+    PayOne is constantly growing for a<br>
+    World without high fees.
+  </p>
+
+  <div class="why-grid">
+
+    <!-- ROW 1 -->
+    <div class="why-card yellow fade-in">
+      <h4>One Contract, One Integration</h4>
+      <p>
+        Don’t get lost in papers!<br>
+        Easy registration, rapid integration!
+      </p>
+    </div>
+
+    <div class="why-card dark fade-in">
+      <i class="fa-solid fa-desktop"></i>
+      <h4>Multi-device support</h4>
+      <p>
+        Don’t get lost in papers!<br>
+        Easy registration, rapid integration!
+      </p>
+    </div>
+
+    <div class="why-card yellow fade-in">
+      <h4>Cost-effective payments</h4>
+      <p>
+        Don’t get lost in papers!<br>
+        Easy registration, rapid integration!
+      </p>
+    </div>
+
+    <!-- ROW 2 -->
+    <div class="why-card yellow fade-in">
+      <h4>Our First-class Support</h4>
+      <p>
+        Don’t get lost in papers!<br>
+        Easy registration, rapid integration!
+      </p>
+    </div>
+
+    <div class="why-card dark fade-in">
+      <i class="fa-regular fa-face-smile"></i>
+      <h4>No app juggling!</h4>
+      <p>
+        Don’t get lost in papers!<br>
+        Easy registration, rapid integration!
+      </p>
+    </div>
+
+    <div class="why-card dark fade-in">
+      <i class="fa-solid fa-user-shield"></i>
+      <h4>Advanced Payer Verification</h4>
+      <p>
+        Don’t get lost in papers!<br>
+        Easy registration, rapid integration!
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<section class="services">
+
+  <!-- HEADER -->
+  <div class="services-header fade-in">
+    <div class="left">
+      <span class="tag">✨ Our Services</span>
+      <h2>Innovative Services For<br>Financial Success</h2>
+    </div>
+
+    <div class="right fade-in">
+      <p>
+        Experience cutting-edge financial maximize growth, &
+        ensure long-term stability.
+      </p>
+      <a href="404.html" class="all-services-btn">ALL SERVICES</a>
+    </div>
+  </div>
+
+  <!-- SERVICES GRID -->
+  <div class="services-grid">
+
+    <div class="service-card fade-in">
+      <div class="icon-box">
+        <i class="fa-solid fa-building-columns"></i>
+      </div>
+      <div class="arrow">↗</div>
+      <h4>Financial Revenue</h4>
+      <p>
+        Seamless and Secure Transfer of Funds Anytime, Anywhere
+        with Transfer Ease.
+      </p>
+    </div>
+
+    <div class="service-card fade-in">
+      <div class="icon-box">
+        <i class="fa-solid fa-chart-line"></i>
+      </div>
+      <div class="arrow">↗</div>
+      <h4>Private Loan</h4>
+      <p>
+        Seamless and Secure Transfer of Funds Anytime, Anywhere
+        with Transfer Ease.
+      </p>
+    </div>
+
+    <div class="service-card fade-in">
+      <div class="icon-box">
+        <i class="fa-solid fa-money-bill-transfer"></i>
+      </div>
+      <div class="arrow">↗</div>
+      <h4>Online Banking</h4>
+      <p>
+        Seamless and Secure Transfer of Funds Anytime, Anywhere
+        with Transfer Ease.
+      </p>
+    </div>
+
+    <div class="service-card fade-in">
+      <div class="icon-box">
+        <i class="fa-solid fa-sack-dollar"></i>
+      </div>
+      <div class="arrow">↗</div>
+      <h4>Transfer of Funds</h4>
+      <p>
+        Seamless and Secure Transfer of Funds Anytime, Anywhere
+        with Transfer Ease.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="process">
+
+  <h2>Fast, Safe & Simple Transactions</h2>
+  <p class="process-subtitle">
+    The easiest and most secure way to receive money anytime,
+    anywhere with ease.
+  </p>
+
+ <div class="timeline fade-in">
+
+  <div class="progress-line"></div>
+
+  <div class="step right" data-step="1">
+    <span class="step-label">STEP_01</span>
+    <h4>Create an Account</h4>
+    <p>Sign up with your email or phone number.</p>
+    <div class="dot"><i class="fa-solid fa-user"></i></div>
+  </div>
+
+  <div class="step left" data-step="2">
+    <span class="step-label">STEP_02</span>
+    <h4>Add Payment Method</h4>
+    <p>Complete a quick verification.</p>
+    <div class="dot"><i class="fa-solid fa-credit-card"></i></div>
+  </div>
+
+  <div class="step right" data-step="3">
+    <span class="step-label">STEP_03</span>
+    <h4>Send or Request Money</h4>
+    <p>Send or receive money instantly.</p>
+    <div class="dot"><i class="fa-solid fa-paper-plane"></i></div>
+  </div>
+
+  <div class="step left" data-step="4">
+    <span class="step-label">STEP_04</span>
+    <h4>Track & Confirm</h4>
+    <p>Track and confirm payments.</p>
+    <div class="dot"><i class="fa-solid fa-check"></i></div>
+  </div>
+
+</div>
+
+
+</section>
+
+<section class="app-download">
+
+  <!-- LEFT IMAGE AREA -->
+  <div class="app-images fade-in">
+    <div class="green-circle"></div>
+
+    <img src="Images/mobile-1.webp" class="phone phone-left" alt="Mobile App Screen">
+    <img src="Images/mobile-2.webp" class="phone phone-right" alt="Mobile App Screen">
+  </div>
+
+  <!-- RIGHT CONTENT -->
+  <div class="app-content fade-in">
+
+    <span class="app-tag">✨ Mobile App 2.0 NEW</span>
+
+    <h2>
+      Download and enjoy<br>
+      the experience
+    </h2>
+
+    <p class="app-desc">
+      Don't miss out! Download now for seamless functionalities
+      and endless possibilities.
+    </p>
+
+    <ul class="feature-list">
+      <li><i class="fa-solid fa-circle-check"></i> Registration and Verification</li>
+      <li><i class="fa-solid fa-circle-check"></i> Making Transactions</li>
+      <li><i class="fa-solid fa-circle-check"></i> Monitoring and Managing Accounts</li>
+      <li><i class="fa-solid fa-circle-check"></i> Built for Global payments</li>
+    </ul>
+
+ <div class="store-buttons">
+  <a href="404.html">
+    <img src="Images/applestore.webp" alt="App Store">
+  </a>
+
+  <a href="404.html">
+    <img src="Images/playstore.webp" alt="Google Play">
+  </a>
+</div>
+
+  </div>
+
+</section>
+
+<section class="payment-method">
+
+  <span class="payment-tag">✨ Payment</span>
+  <h2>Payment Method</h2>
+
+  <!-- LOGO ARC -->
+  <div class="payment-arc fade-in">
+
+    <div class="pay-card rotate-1">
+      <img src="Images/pay1.webp" alt="UnionPay">
+    </div>
+
+    <div class="pay-card rotate-2">
+      <img src="Images/pay2.webp" alt="Zapper">
+    </div>
+
+    <div class="pay-card rotate-3">
+      <img src="Images/pay3.webp" alt="MasterCard">
+    </div>
+
+    <div class="pay-card rotate-4">
+      <img src="Images/pay4.webp" alt="Discover">
+    </div>
+
+    <div class="pay-card rotate-5">
+      <img src="Images/pay5.webp" alt="PayPal">
+    </div>
+
+    <div class="pay-card rotate-6">
+      <img src="Images/pay6.webp" alt="Troy">
+    </div>
+
+    <div class="pay-card rotate-7">
+      <img src="Images/pay7.webp" alt="Visa">
+    </div>
+
+  </div>
+
+</section>
+
+<footer class="footer">
+
+  <div class="footer-container fade-in">
+
+    <!-- BRAND -->
+    <div class="footer-col brand">
+      <div class="logo1">
+        <img src="Images/logo.webp" alt="Logo">
+      </div>
+
+      <p>
+        We've got the perfect tools for your success.
+        Join us today and empower toward excellence.
+      </p>
+
+      <div class="social-icons">
+        <a href="404.html"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="404.html"><i class="fa-brands fa-youtube"></i></a>
+        <a href="404.html"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="404.html">About Us</a></li>
+        <li><a href="404.html">Payment</a></li>
+        <li><a href="404.html">Faqs</a></li>
+        <li><a href="404.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="footer-col">
+      <h4>Our Services</h4>
+      <ul>
+        <li><a href="404.html">Financial Revenue</a></li>
+        <li><a href="404.html">Online Banking</a></li>
+        <li><a href="404.html">Private Loan</a></li>
+        <li><a href="404.html">Transfer of Funds</a></li>
+      </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <p>Salem, Tamilnadu</p>
+      <p>support@stackly.com</p>
+      <p>+91 0123456789</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom fade-in">
+    <span>Copyright © 2026 <b>Stackly</b> All Rights Reseverd.</span>
+  </div>
+
+</footer>
+
+<script>
+const steps = document.querySelectorAll(".step");
+const duration = 18000; // match CSS animation time
+
+function animateSteps() {
+  steps.forEach(step => step.classList.remove("active"));
+
+  steps.forEach((step, index) => {
+    setTimeout(() => {
+      step.classList.add("active");
+    }, (duration / steps.length) * index);
+  });
+}
+
+animateSteps();
+setInterval(animateSteps, duration);
+</script>
+
+<script>
+function toggleMenu() {
+  document.querySelector("nav").classList.toggle("active");
+}
+</script>
+
+
+<script>
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("show");
+        }
+      });
+    },
+    { threshold: 0.15 }
+  );
+
+  document.querySelectorAll(
+    ".fade-in, .fade-left, .fade-right, .fade-zoom"
+  ).forEach(el => observer.observe(el));
+</script>
+
+
+<script>
+  document.body.classList.add("loading");
+
+  window.addEventListener("load", () => {
+    setTimeout(() => {
+      document.getElementById("page-loader").classList.add("hide");
+      document.body.classList.remove("loading");
+    }, 3500); // ⏱️ 3.5 seconds
+  });
+</script>
+
+
+<script src="script.js"></script>
+</body>
+</html>

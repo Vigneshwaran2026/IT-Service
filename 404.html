@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>404 – Payment Page Not Found</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* ===========================
+   RESET
+=========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
+/* ===========================
+   PAGE BACKGROUND
+=========================== */
+body {
+  background: linear-gradient(180deg, #0f3d3e, #134e4a);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+/* ===========================
+   FLOATING PAYMENT SHAPES
+=========================== */
+.bg span {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  background: rgba(182, 255, 42, 0.12);
+  border-radius: 50%;
+  animation: float 18s infinite ease-in-out;
+}
+
+.bg span:nth-child(1) { top: 10%; left: 15%; }
+.bg span:nth-child(2) { bottom: 15%; right: 20%; width: 140px; height: 140px; animation-duration: 22s; }
+.bg span:nth-child(3) { top: 35%; right: 10%; width: 100px; height: 100px; animation-duration: 26s; }
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-35px); }
+  100% { transform: translateY(0); }
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+.error-box {
+  text-align: center;
+  max-width: 520px;
+  padding: 30px;
+  z-index: 2;
+  animation: fadeUp 1.2s ease forwards;
+}
+
+/* ===========================
+   404 NUMBER ANIMATION
+=========================== */
+.error-box h1 {
+  font-size: 120px;
+  font-weight: 900;
+  color: #b6ff2a;
+  letter-spacing: 4px;
+  animation: pulse 2.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* ===========================
+   TEXT
+=========================== */
+.error-box h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.error-box p {
+  font-size: 15px;
+  color: #e5e7eb;
+  margin-bottom: 35px;
+}
+
+/* ===========================
+   PAYMENT ICON
+=========================== */
+.payment-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 2px dashed #b6ff2a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  animation: spin 6s linear infinite;
+}
+
+.payment-icon span {
+  font-size: 28px;
+  color: #b6ff2a;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  padding: 14px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* PRIMARY */
+.btn.primary {
+  background: #b6ff2a;
+  color: #000;
+}
+
+.btn.primary:hover {
+  background: #fff;
+  color: #0f3d3e;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(182,255,42,0.4);
+}
+
+/* OUTLINE */
+.btn.outline {
+  border: 2px solid #b6ff2a;
+  color: #b6ff2a;
+}
+
+.btn.outline:hover {
+  background: #b6ff2a;
+  color: #000;
+  transform: translateY(-3px);
+}
+
+/* ===========================
+   FADE IN
+=========================== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+@media (max-width: 768px) {
+  .error-box h1 {
+    font-size: 90px;
+  }
+
+  .error-box h2 {
+    font-size: 26px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND -->
+<div class="bg">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+<!-- CONTENT -->
+<div class="error-box">
+  
+  <div class="payment-icon">
+    <span>₹</span>
+  </div>
+
+  <h1>404</h1>
+  <h2>Payment Page Not Found</h2>
+  <p>
+    The payment request you're trying to access is unavailable
+    or has already been completed.
+  </p>
+
+  <div class="actions">
+    <a href="index.html" class="btn primary">Back to Home</a>
+  </div>
+
+</div>
+
+</body>
+</html>
